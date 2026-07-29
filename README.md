@@ -17,5 +17,5 @@ Relacionamentos:
 - Um hóspede pode realizar várias reservas.
 - Um quarto pode possuir várias reservas.
 - Um tipo de quarto pode possuir vários quartos cadastrados.
-- 
+  
 Essa estrutura facilita o controle das reservas e mantém os dados organizados.
